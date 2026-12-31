@@ -1,0 +1,63 @@
+{
+  "id": "gotohell",
+  "title": "Ysystem3: Go To Hell",
+  "description": "Aventura para Ysystem3 SRD con escenas, personajes, PNJ y diarios listos para importar. Contenido basado en el SRD de Walhalla Ediciones (CC BY 4.0). No afiliado ni aprobado por Walhalla Ediciones.",
+  "version": "1.0.0",
+  "compatibility": {
+    "minimum": "13",
+    "verified": "14"
+  },
+  "authors": [
+    {
+      "name": "Werkstoff747",
+      "url": "https://github.com/Werkstoff747"
+    }
+  ],
+  "languages": [
+    {
+      "lang": "es",
+      "name": "Español",
+      "path": "lang/es.json"
+    }
+  ],
+  "relationships": {
+    "systems": [
+      {
+        "id": "ysystem3-srd",
+        "type": "system",
+        "manifest": "https://github.com/ManuRomera/ysystem3-srd/releases/latest/download/system.json",
+        "compatibility": {
+          "minimum": "1.2.2"
+        }
+      }
+    ]
+  },
+  "packs": [
+    {
+      "name": "aventura",
+      "label": "Go To Hell",
+      "path": "packs/aventura",
+      "type": "Adventure",
+      "system": "ysystem3-srd",
+      "ownership": {
+        "PLAYER": "NONE",
+        "ASSISTANT": "OWNER"
+      }
+    }
+  ],
+  "packFolders": [
+    {
+      "name": "Ysystem3: Go To Hell",
+      "sorting": "m",
+      "packs": [
+        "aventura"
+      ]
+    }
+  ],
+  "url": "https://github.com/Werkstoff747/gotohell",
+  "manifest": "https://github.com/Werkstoff747/gotohell/releases/latest/download/module.json",
+  "download": "https://github.com/Werkstoff747/gotohell/releases/latest/download/module.zip",
+  "readme": "https://github.com/Werkstoff747/gotohell#readme",
+  "bugs": "https://github.com/Werkstoff747/gotohell/issues",
+  "license": "LICENSE"
+}
